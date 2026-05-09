@@ -1,0 +1,75 @@
+हा एक UML Class Diagram आहे. यात classes मधले relationship दाखवले आहेत.
+Diagram मधले Classes:
+1. Customer
+Customer class मध्ये:
+Attributes:
+name : String
+location : String
+Functions:
+sendOrder()
+receiveOrder()
+👉 म्हणजे customer order पाठवू आणि receive करू शकतो.
+2. Order (Super Class / Parent Class)
+ही abstract/base class आहे.
+Attributes:
+date : Date
+number : String
+Functions:
+confirm()
+close()
+👉 Order संबंधित common properties इथे आहेत.
+3. SpecialOrder (Subclass / Child Class)
+ही Order पासून inherit झाली आहे.
+Functions:
+confirm()
+close()
+dispatch()
+👉 Special order साठी extra dispatch function आहे.
+4. NormalOrder (Subclass / Child Class)
+ही पण Order पासून inherit झाली आहे.
+Functions:
+confirm()
+close()
+dispatch()
+receive()
+👉 Normal order मध्ये dispatch आणि receive दोन्ही आहेत.
+Relationships Explained
+1. Association Relationship
+Customer -------- Order
+इथे 1 आणि n दाखवलं आहे.
+Meaning:
+1 Customer → many Orders
+एका customer चे अनेक orders असू शकतात.
+2. Generalization / Inheritance
+SpecialOrder आणि NormalOrder हे Order चे subclasses आहेत.
+Triangle arrow (△) म्हणजे inheritance.
+Meaning:
+Child classes parent class चे properties वापरतात.
+Simple Summary
+Order = Parent class
+SpecialOrder, NormalOrder = Child classes
+Customer अनेक orders करू शकतो
+Child classes parent class चे data आणि functions inherit करतात
+हा diagram Object-Oriented Programming मधले:
+Class
+Inheritance
+Association
+हे concepts दाखवतो.
+
+Practical -2 :- Consider online shopping system. Perform the following tasks and draw the class diagram using UML tool.  
+Represent the individual classes, and objects  
+Add methods  
+
+practical -3 :- Consider the online shopping system in the assignment 2.  
+Draw the sequence diagram using UML tool to show message exchanges
+
+Practical -4 :-  Consider your neighboring travel agent from whom you can purchase flight tickets. To book a ticket you 
+need to provide details about your journey i.e. on which date and at what time you would like to travel. You also 
+need to provide your address. The agency has recently been modernized. So, you can pay either by cash or by 
+card. You can also cancel a booked ticket later if you decide to change your plan. In that case you need to book 
+a new ticket again. Your agent also allows you to book a hotel along with flight ticket. While cancelling a flight 
+ticket you can also cancel hotel booking. Appropriate refund as per policy is made in case of cancellation.  
+Perform the following tasks and draw the use case diagram using UML tool.  
+a. Identify the use cases from a given non-trivial problem statement.  
+b. Identify the primary and secondary actors for a system.  
+c. Use to generalization of use cases and «include» stereotypes to prevent redundancy in the coding phase.

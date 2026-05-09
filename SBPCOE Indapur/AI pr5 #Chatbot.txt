@@ -1,0 +1,111 @@
+
+# Medical Chatbot
+
+medical_db = {
+
+    "fever": "Take rest and drink fluids",
+    "cough": "Use steam and warm water",
+    "headache": "Take proper sleep and rest",
+    "cold": "Drink warm fluids",
+    "stomach pain": "Eat light food"
+}
+
+def chatbot():
+
+    print("Medical Chatbot")
+    print("Type exit to stop")
+
+    while True:
+
+        user = input("You: ").lower()
+
+        if user == "exit":
+            print("Bot: Goodbye")
+            break
+
+        elif user in medical_db:
+            print("Bot:", medical_db[user])
+
+        else:
+            print("Bot: Symptom not found")
+
+chatbot()
+######################################################################3
+# Student Help Chatbot
+
+student_db = {
+
+    "python": "Python is easy and useful for AI and web development",
+    "java": "Java is object oriented programming language",
+    "html": "HTML is used to create web pages",
+    "database": "Database stores and manages data",
+    "network": "Computer network connects multiple systems"
+}
+
+def chatbot():
+
+    print("Student Chatbot")
+    print("Type exit to stop")
+
+    while True:
+
+        user = input("TOPIC: ").lower()
+
+        if user == "exit":
+            print("Bot: Goodbye")
+            break
+
+        elif user in student_db:
+            print("Bot:", student_db[user])
+
+        else:
+            print("Bot: Topic not found")
+
+chatbot()
+
+############################################################################
+
+Practical 5: Chatbot
+
+Chatbot is AI program that communicates with users automatically.
+
+How Chatbot Works: 
+User enters message
+Program checks condition
+Bot replies automatically
+
+Types of Chatbots:- 
+Rule-based chatbot
+AI chatbot
+
+This practical uses rule-based chatbot.
+
+Applications:- 
+Customer support
+Banking systems
+Online shopping
+
+Time Complexity
+O(n)
+
+Depends on number of conditions checked.
+
+Space Complexity
+O(1)
+
+##########################################################################33
+Code Explanation
+User Input
+input("You: ")
+
+Takes message from user.
+
+Condition Checking
+if user.lower() == "hello"
+
+Checks user message.
+
+Loop
+while True
+
+Runs chatbot continuously.

@@ -1,0 +1,128 @@
+# Selection Sort
+##practical 3
+
+arr = [64, 25, 12, 22, 11]
+
+n = len(arr)
+
+for i in range(n):
+
+    min_index = i
+
+    for j in range(i + 1, n):
+
+        if arr[j] < arr[min_index]:
+            min_index = j
+
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+
+print("Sorted Array:")
+print(arr)
+  
+###################################################################################################
+Practical 3: Selection Sort Algorithm
+Aim
+
+To implement Selection Sort Algorithm in Python.
+
+Introduction
+
+Selection Sort is a simple sorting algorithm used to arrange elements in ascending order.
+
+It repeatedly selects the smallest element from unsorted part and places it at correct position.
+
+It is easy to understand and suitable for small datasets.
+
+What is Sorting?
+
+Sorting means arranging data in:
+
+Ascending order → small to large
+Descending order → large to small
+
+Example:
+
+Before Sorting:
+64 25 12 22 11
+
+After Sorting:
+11 12 22 25 64
+What is Selection Sort?
+
+Selection Sort works by:
+
+Finding minimum element
+Swapping it with first position
+Repeating process for remaining elements
+Working of Selection Sort
+
+Suppose array is:
+
+64 25 12 22 11
+Pass 1
+Smallest element = 11
+
+Swap 64 and 11
+
+11 25 12 22 64
+
+Pass 2
+Smallest element = 12
+
+Swap 25 and 12
+
+11 12 25 22 64
+
+Pass 3
+smallest element = 22
+
+Swap 25 and 22
+
+11 12 22 25 64
+
+Array becomes sorted.
+
+Algorithm:- 
+Start
+Select first element
+Find minimum element
+Swap values
+Repeat for remaining array
+Stop
+
+################################################################################################33
+
+Code Explanation
+Step 1: Create Array
+arr = [64, 25, 12, 22, 11]
+
+Stores unsorted elements.
+
+Step 2: Find Length
+n = len(arr)
+
+Calculates size of array.
+
+Step 3: Outer Loop
+for i in range(n):
+
+Runs passes one by one.
+
+Step 4: Assume Minimum Index
+min_index = i
+
+Assumes current element is smallest.
+
+Step 5: Compare Elements
+if arr[j] < arr[min_index]
+
+Finds smallest element.
+
+Step 6: Swap Elements
+arr[i], arr[min_index] = arr[min_index], arr[i]
+
+Places smallest element at correct position.
+
+Output
+Sorted Array:
+[11, 12, 22, 25, 64]

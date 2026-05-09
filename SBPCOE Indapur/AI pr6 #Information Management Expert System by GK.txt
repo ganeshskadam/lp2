@@ -1,0 +1,180 @@
+class ExpertSystem:
+
+    def __init__(self):
+
+        self.rules = {
+
+            "slow": "Delete unwanted files, clear cache memory, uninstall unused software, restart computer, increase RAM, scan for malware",
+
+            "internet": "Check WiFi connection, restart router, reconnect network cable, check airplane mode, reset network settings, contact ISP",
+
+            "virus": "Install antivirus, scan complete system, update antivirus software, avoid unknown websites, do not download unsafe files, remove infected files"
+        }
+
+    def run(self):
+
+        print("Expert System")
+
+        problem = input("Enter problem (slow/internet/virus): ")
+
+        if problem in self.rules:
+
+            print("Solution:", self.rules[problem])
+
+        else:
+
+            print("No solution found")
+
+
+system = ExpertSystem()
+
+system.run()
+
+
+
+
+# Practical 6: Information Management Expert System
+
+## Theory
+
+### What is Expert System?
+
+Expert System is an Artificial Intelligence (AI) program that makes decisions like a human expert.
+
+It works using:
+
+* Rules
+* Knowledge Base
+* Decision Making
+
+---
+
+# About the Program
+
+This program is an Information Management Expert System.
+
+It identifies computer problems and provides solutions automatically using predefined rules.
+
+The system checks the user problem and gives expert advice.
+
+---
+
+# Problems Covered
+
+| Problem        | Solution                                         |
+| -------------- | ------------------------------------------------ |
+| Slow System    | Delete unwanted files, clear cache, increase RAM |
+| Internet Issue | Check WiFi, restart router, reset network        |
+| Virus Attack   | Install antivirus, scan system                   |
+
+---
+
+# How It Works
+
+1. User enters the problem.
+2. System checks the problem in `self.rules`.
+3. If problem exists:
+
+   * Solution is displayed.
+4. Otherwise:
+
+   * "No solution found" is displayed.
+
+---
+
+# Rules Used
+
+```python id="1y7mqa"
+self.rules = {
+
+    "slow": "Delete unwanted files, clear cache memory, uninstall unused software, restart computer, increase RAM, scan for malware",
+
+    "internet": "Check WiFi connection, restart router, reconnect network cable, check airplane mode, reset network settings, contact ISP",
+
+    "virus": "Install antivirus, scan complete system, update antivirus software, avoid unknown websites, do not download unsafe files, remove infected files"
+}
+```
+
+---
+
+# Applications
+
+* Computer Troubleshooting
+* Technical Support Systems
+* Help Desk Management
+* Information Management
+* AI Based Decision Systems
+
+---
+
+# Advantages
+
+* Fast decision making
+* Easy to use
+* Reduces human effort
+* Provides expert advice automatically
+
+---
+
+# Time Complexity
+
+O(1)
+
+The system directly searches the problem in dictionary rules.
+
+---
+
+# Space Complexity
+
+O(1)
+
+Constant memory is used.
+
+---
+
+# Code Explanation
+
+## Rule Base
+
+```python id="5g3cwe"
+self.rules = {}
+```
+
+Stores all expert rules and solutions.
+
+---
+
+## Input
+
+```python id="3v8kpd"
+problem = input()
+```
+
+Takes problem from user.
+
+---
+
+## Decision Making
+
+```python id="u2v9ma"
+if problem in self.rules
+```
+
+Checks whether problem exists in rule base.
+
+---
+
+## Output
+
+```python id="v7q2lf"
+print("Solution:", self.rules[problem])
+```
+
+Displays solution to user.
+
+---
+
+# Conclusion
+
+Thus, the Information Management Expert System was successfully implemented using Python with rule-based decision making.
+

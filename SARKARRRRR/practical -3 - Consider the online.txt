@@ -1,0 +1,69 @@
+practical -3 :- Consider the online shopping system in the assignment 2.  
+Draw the sequence diagram using UML tool to show message exchanges
+
+
+हा UML Sequence Diagram आहे.
+यात online shopping system मध्ये messages कसे flow होतात ते दाखवलं आहे.
+Diagram Components
+Actor
+👤 Customer
+System वापरणारा user
+Objects / Lifelines
+Application Interface
+ItemId
+Purchase Interface
+Checkout
+Normal Order
+हे सर्व vertical dotted lines म्हणजे lifelines आहेत.
+Flow Explanation Step by Step
+1. Browse Item
+Customer → Application Interface
+Message: browse item
+👉 Customer products पाहतो.
+2. Query Item
+Application Interface → ItemId
+Message: query item
+👉 System item ची information शोधतो.
+3. Select Item
+Customer → Application Interface
+Message: select item
+👉 Customer item select करतो.
+4. Purchase
+Customer → Purchase Interface
+Message: purchase
+👉 Customer buy process सुरू करतो.
+5. Get Selected Item
+Purchase Interface ↔ Application Interface
+Message: get selected item
+👉 Selected item ची details घेतली जातात.
+6. Authorize Purchase
+Purchase Interface → Checkout
+Message: authorize purchase
+👉 Payment/order authorization सुरू होते.
+7. Authorization
+Checkout → Normal Order
+Message: authorization
+👉 Order confirm केला जातो.
+8. Display Selected Item
+System → Customer
+Message: display selected item
+👉 Selected product display होतो.
+9. Display Price Info
+System → Customer
+Message: display price info
+👉 Price information दाखवली जाते.
+Important Symbols
+Symbol
+Meaning
+Stickman
+Actor
+Rectangle top
+Object/Class
+Dotted vertical line
+Lifeline
+Arrow →
+Message
+Thin rectangle on line
+Activation
+Short Definition
+Sequence Diagram system मधील objects एकमेकांशी कोणत्या sequence मध्ये interact करतात ते दाखवतो.

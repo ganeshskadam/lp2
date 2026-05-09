@@ -1,0 +1,162 @@
+Practical :-1 Consider a library, where a member can perform two operations: issue book and return it. A book is issued to a 
+member only after verifying his credentials. Develop a use case diagram for the given library system by 
+identifying the actors and use cases and associate the use cases with the actors by drawing a use case diagram. 
+Use UML tool. 
+##################
+
+What is a Use Case Diagram?
+
+A Use Case Diagram is a UML (Unified Modeling Language) diagram used to show:
+Different users (actors) of the system
+Functions performed by the system
+Interaction between users and the system
+This diagram represents a Library Management System.
+Main Components of Diagram
+1. System Boundary
+The large rectangle represents the:
+Library Management System
+All activities inside this box are functions of the library system.
+2. Actors in the Diagram
+Actors are users who interact with the system.
+A) User
+The main actor who uses library services.
+The user can:
+Authenticate/Login
+Request new book
+Reserve a book
+Renew a book
+Pay fine
+Give feedback
+Register as new user
+B) Student
+Student is a type of User.
+Meaning:
+Student can perform all activities of User.
+C) Staff
+Staff is also a type of User.
+Meaning:
+Staff members can also use library services.
+D) Librarian
+The librarian manages records and database.
+The librarian can:
+Add record
+Delete book record
+Update book record
+Search and update database
+E) Library Database
+External database connected with the system.
+Used for:
+Storing and retrieving records
+Explanation of Each Use Case
+User Side Functions
+1. Authenticate
+User logs into the system using ID and password.
+Includes:
+Validate User or Password
+Meaning:
+System checks whether entered login details are correct.
+2. Request New Book
+User can request the library to add a new book.
+Example: A student requests a new programming book.
+3. Reserve a Book
+User reserves a book if it is currently unavailable.
+Purpose:
+Book becomes reserved for that user when available.
+4. Renew a Book
+User extends the borrowing period of a book.
+Extends:
+Invalid Renewal
+Meaning:
+If renewal rules fail, system shows invalid renewal.
+Example:
+Book already reserved by another user
+Renewal limit exceeded
+5. Pays Fine
+User pays fine for late return of books.
+6. Feedback
+User gives feedback about library services.
+Includes:
+Fills the Feedback Form
+Meaning: User must fill form to submit feedback.
+7. Register New User
+New user creates library account.
+Includes:
+Fill up Registration Form
+Get Library Card ID
+Meaning: Registration process requires form filling and generating card ID.
+Librarian Side Functions
+1. Add Record
+Librarian adds new book records.
+Includes:
+Search and update database
+Meaning: Database is updated after adding records.
+2. Delete Book Record
+Librarian removes old or unavailable books.
+Extends:
+Invalid ID
+Meaning: If book ID is wrong, deletion fails.
+3. Update Book Record
+Librarian updates book information.
+Example:
+Quantity
+Author name
+Book status
+Includes:
+Update Record ID
+Extends:
+Invalid ID
+Meaning: System checks whether entered record ID exists.
+Relationships Used in Diagram
+1. Association
+Straight line between actor and use case.
+Meaning:
+Actor interacts with system function.
+Example: User → Reserve a book
+2. Include Relationship
+Shown using: <<include>>
+Meaning:
+One function always uses another function.
+Example: Authenticate → Validate User or Password
+3. Extend Relationship
+Shown using: <<extend>>
+Meaning:
+Optional or exceptional condition occurs.
+Example: Renew Book → Invalid Renewal
+Working of the System (Flow)
+Step-by-Step Flow
+User registers into system
+Gets library card ID
+Logs in using authentication
+Searches/reserves/renews books
+Pays fine if needed
+Gives feedback
+Meanwhile:
+Librarian manages database
+Adds/deletes/updates records
+System stores information in library database
+Advantages of This System
+Easy book management
+Fast searching and reservation
+Automatic fine management
+Secure authentication
+Better database handling
+Digital record maintenance
+Short Viva/Exam Points
+Important Actors
+User
+Student
+Staff
+Librarian
+Library Database
+Main Use Cases
+Authenticate
+Reserve Book
+Renew Book
+Pay Fine
+Add/Delete/Update Record
+Relationships
+Association
+Include
+Extend
+Simple Conclusion
+The Library Management System use case diagram shows how users and librarians interact with the system. It explains book management, user registration, authentication, feedback, fine payment, and database operations in a simple graphical form.

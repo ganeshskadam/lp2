@@ -1,0 +1,117 @@
+Practical -4 :-  Consider your neighboring travel agent from whom you can purchase flight tickets. To book a ticket you 
+need to provide details about your journey i.e. on which date and at what time you would like to travel. You also 
+need to provide your address. The agency has recently been modernized. So, you can pay either by cash or by 
+card. You can also cancel a booked ticket later if you decide to change your plan. In that case you need to book 
+a new ticket again. Your agent also allows you to book a hotel along with flight ticket. While cancelling a flight 
+ticket you can also cancel hotel booking. Appropriate refund as per policy is made in case of cancellation.  
+Perform the following tasks and draw the use case diagram using UML tool.  
+a. Identify the use cases from a given non-trivial problem statement.  
+b. Identify the primary and secondary actors for a system.  
+c. Use to generalization of use cases and «include» stereotypes to prevent redundancy in the coding phase.
+
+
+1st dia:-
+हा UML Use Case Diagram आहे.
+हा Airport System कसा काम करतो ते दाखवतो.
+Main Parts
+1. System Boundary
+मोठा rectangle = <<Business>> Airport
+👉 Airport system ची boundary दाखवते.
+2. Actors
+Tour Guide
+Group check-in करतो.
+Passenger
+Individual check-in
+Security screening करतो.
+3. Generalization Between Actors
+Tour Guide △ Passenger
+👉 Tour Guide हा Passenger चा special type आहे.
+Meaning:
+Tour Guide passenger चे functions वापरू शकतो.
+4. Use Cases (Ovals)
+Group Check-in
+👉 Group साठी check-in
+Individual Check-in
+👉 एका passenger साठी check-in
+Baggage Check-in
+👉 सामान check-in
+Security Screening
+👉 Security checking process
+Relationships
+Association
+Actor ↔ Use Case connection
+Example: Passenger → Individual Check-in
+👉 Passenger हा use case perform करतो.
+Include Relationship
+<<include>>
+Group Check-in → Individual Check-in
+Meaning:
+Group check-in मध्ये individual check-in compulsory आहे.
+👉 Include = mandatory functionality
+Extend Relationship
+<<extend>>
+Baggage Check-in → Individual Check-in
+Meaning:
+काही वेळा baggage check-in लागतो.
+👉 Extend = optional/additional functionality
+Multiplicity
+1..*
+Meaning:
+One or more passengers असू शकतात.
+Short Summary
+Element
+Meaning
+Actor
+System वापरणारा
+Use Case
+Function/process
+Include
+Mandatory process
+Extend
+Optional process
+Generalization
+Inheritance
+Association
+Connection
+Simple Definition
+Use Case Diagram system मधील actors आणि system functionalities मधील interaction दाखवतो.
+
+
+############## 2nd dia #########
+
+हा diagram एक Use Case Diagram आहे. Software Engineering मध्ये system चे functional requirements दाखवण्यासाठी हा diagram वापरला जातो. यात वेगवेगळे users (actors) system मधील कोणकोणत्या functions (use cases) सोबत interact करतात ते दाखवले जाते.
+Diagram मधील मुख्य components खालीलप्रमाणे आहेत:
+1. Actors (कोण)
+हे system सोबत interact करणारे बाहेरील entities असतात. त्यांना stick figure ने दाखवले जाते.
+Passenger: Individual check-in आणि security screening करतो.
+Tour Guide: Group check-in manage करतो आणि तो Passenger चा special type आहे.
+2. Use Cases (काय काम होते)
+System boundary च्या आत असलेले ovals म्हणजे system perform करणारी कामे.
+Group Check-in: Group passengers साठी check-in process.
+Individual Check-in: एका passenger साठी check-in process.
+Baggage Check-in: Passenger चे luggage process करणे.
+Security Screening: Passenger ची security verification करणे.
+3. Relationships आणि Notations
+System Boundary
+मोठा rectangle <<Business>> Airport
+हा airport system ची सीमा दाखवतो. Rectangle च्या आतली सर्व functions system चा भाग असतात.
+Association
+Actors आणि use cases मधील solid lines.
+हे actor कोणत्या function सोबत interact करतो ते दाखवतात.
+Include Relationship <<include>>
+“Group Check-in” पासून “Individual Check-in” कडे असलेला arrow दाखवतो की group check-in करताना individual check-in process compulsory आहे.
+म्हणजे:
+Include = Mandatory process
+Extend Relationship <<extend>>
+“Baggage Check-in” पासून “Individual Check-in” कडे असलेला arrow दाखवतो की baggage check-in हा optional process आहे. तो फक्त काही conditions मध्येच होतो.
+म्हणजे:
+Extend = Optional functionality
+Generalization Relationship
+“Tour Guide” आणि “Passenger” मधील relationship inheritance/generalization दाखवते.
+म्हणजे:
+Tour Guide हा Passenger चा specialized type आहे.
+Multiplicity 1..*
+याचा अर्थ:
+एक किंवा अधिक passengers process मध्ये सहभागी होऊ शकतात.
+Technical Summary
+हा diagram Airport Business System दाखवतो ज्यात Passenger आणि Tour Guide सारखे actors airport मधील services जसे Group Check-in, Individual Check-in, Baggage Check-in आणि Security Screening सोबत interact करतात. तसेच diagram मध्ये association, include, extend, generalization आणि multiplicity relationships दाखवले आहेत.

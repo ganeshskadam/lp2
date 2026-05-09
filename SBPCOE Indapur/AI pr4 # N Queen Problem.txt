@@ -1,0 +1,111 @@
+# N Queen Problem
+
+N = 4
+
+board = [["." for i in range(N)] for j in range(N)]
+
+def safe(row, col):
+
+    # Check left side
+    for i in range(col):
+        if board[row][i] == "Q":
+            return False
+
+    # Check upper diagonal
+    i = row
+    j = col
+
+    while i >= 0 and j >= 0:
+        if board[i][j] == "Q":
+            return False
+        i -= 1
+        j -= 1
+
+    # Check lower diagonal
+    i = row
+    j = col
+
+    while i < N and j >= 0:
+        if board[i][j] == "Q":
+            return False
+        i += 1
+        j -= 1
+
+    return True
+
+def solve(col):
+
+    if col >= N:
+        return True
+
+    for i in range(N):
+
+        if safe(i, col):
+
+            board[i][col] = "Q"
+
+            if solve(col + 1):
+                return True
+
+            board[i][col] = "."
+
+    return False
+
+solve(0)
+
+print("Solution:")
+
+for i in board:
+    print("".join(i))
+
+
+###############################################################################
+Practical 4: N-Queen Problem
+
+N-Queen problem places queens on chessboard so no queen attacks another queen.
+
+Queen Attack Conditions
+
+Queen attacks:
+
+Row
+Column
+Diagonal
+Backtracking
+
+Backtracking tries one solution.
+If wrong → returns back.
+
+How It Works:- 
+Place queen
+Check safe position
+Move next column
+If unsafe → backtrack
+Time Complexity
+O(N!)
+
+Space Complexity
+O(N2)
+Board matrix stored.
+
+Applications:- 
+AI Problems
+Puzzle Solving
+Game Theory
+
+######################################################################################
+Code Explanation
+Board Creation
+board = [[0] * N for i in range(N)]
+
+Creates chessboard.
+
+Safe Function
+def safe(row, col):
+
+Checks safe position.
+
+Backtracking
+board[i][col] = 0
+
+Removes queen if solution fails.

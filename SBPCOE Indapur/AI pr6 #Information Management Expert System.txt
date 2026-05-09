@@ -1,0 +1,114 @@
+# Expert System   Practical 6: Information Management Expert System
+
+print("Expert System")
+
+problem = input("Enter problem (slow/internet/virus): ")
+
+if problem == "slow":
+    print("Solution: Delete unwanted files")
+
+elif problem == "internet":
+    print("Solution: Check WiFi connection")
+
+elif problem == "virus":
+    print("Solution: Install antivirus")
+
+else:
+    print("No solution found")
+
+#####Practical 6: Employee Performance Evaluation Expert System
+
+# Employee Performance Evaluation Expert System
+
+print("Employee Performance Evaluation System")
+
+name = input("Enter Employee Name: ")
+
+attendance = int(input("Enter Attendance Percentage: "))
+task = int(input("Enter Task Completion Percentage: "))
+communication = int(input("Enter Communication Skill Marks (out of 100): "))
+
+# Calculate average
+average = (attendance + task + communication) / 3
+
+print("\nEmployee Name:", name)
+print("Average Score:", average)
+
+# Performance Evaluation
+if average >= 80:
+    print("Performance: Excellent")
+
+elif average >= 60:
+    print("Performance: Good")
+
+elif average >= 40:
+    print("Performance: Average")
+
+else:
+    print("Performance: Poor")
+
+##########################################################################################3
+Practical 6: Employee Performance Evaluation System:- 
+
+Expert system evaluates employee performance using rules.
+
+What is Expert System?
+
+Expert system is AI program that makes decisions like human expert.
+
+It uses:
+
+Rules
+Knowledge
+Conditions
+
+How It Works:- 
+User enters employee data
+Program calculates average
+System gives performance result
+
+Formula Used:-
+Average=
+Attendance+Task+Communication
+	​3
+
+Performance Conditions:- 
+Average	Result
+80+	Excellent
+60+	Good
+40+	Average
+Below 40	Poor
+
+Applications:- 
+
+HR Management
+Office Automation
+Employee Analysis
+
+Time Complexity
+O(1)
+
+Only simple calculations used.
+
+Space Complexity
+O(1)
+Constant memory used.
+
+######################################################################################################
+
+Code Explanation
+Input
+attendance = int(input())
+
+Takes employee data.
+
+Average Calculation
+average = (attendance + task + communication) / 3
+
+Calculates average marks.
+
+Decision Making
+if average >= 80
+
+Checks performance category.
+

@@ -1,0 +1,135 @@
+# DFS and BFS Program
+
+graph = {
+    'A': ['B', 'C'],
+    'B': ['D', 'E'],
+    'C': ['F'],
+    'D': [],
+    'E': [],
+    'F': []
+}
+
+# DFS
+def dfs(node, visited):
+    if node not in visited:
+        print(node, end=" ")
+        visited.add(node)
+
+        for neighbour in graph[node]:
+            dfs(neighbour, visited)
+
+# BFS
+def bfs(start):
+    visited = []
+    queue = [start]
+
+    while queue:
+        node = queue.pop(0)
+
+        if node not in visited:
+            print(node, end=" ")
+            visited.append(node)
+
+            for neighbour in graph[node]:
+                queue.append(neighbour)
+
+print("DFS Traversal:")
+dfs('A', set())
+
+print("\nBFS Traversal:")
+bfs('A')
+
+
+
+########################################################
+
+Practical 1: DFS and BFS Traversal
+Concept
+
+Graph traversal means visiting all nodes of graph one by one.
+
+There are two main methods:
+
+DFS (Depth First Search)
+BFS (Breadth First Search)
+
+1) DFS (Depth First Search):- 
+
+DFS visits nodes deeply first and then backtracks.
+
+It uses:
+
+Stack
+Recursion
+
+Steps of DFS:- 
+
+Start from source node
+Visit node
+Mark as visited
+Visit neighbour recursively
+Repeat until all nodes visited
+
+Time Complexity :- O(V+E)
+
+Where:
+V = Number of Vertices
+E = Number of Edges
+Space Complexity :- O(V)
+
+Because stack/recursion stores visited nodes.
+
+2) BFS (Breadth First Search):- 
+
+BFS visits nodes level by level. It uses Queue data structure.
+
+Steps of BFS
+
+Start from source node
+Insert node into queue
+Remove node from queue
+Visit neighbours
+Repeat until queue becomes empty
+
+Time Complexity :- O(V+E)
+
+Space Complexity :- O(V)
+
+
+Difference Between DFS and BFS
+   DFS	                  BFS
+Uses Stack	       Uses Queue
+Goes deep first	      Goes level by level
+Uses recursion   	Uses iteration
+Less memory	      More memory
+
+
+#############################################################################
+
+Code Explanation
+Graph Creation
+graph = {
+    'A': ['B', 'C']
+}
+
+Stores graph nodes and neighbours.
+
+DFS Function
+def dfs(node, visited):
+
+Creates DFS function.
+
+Recursive Call
+dfs(neighbour, visited)
+
+Visits neighbour recursively.
+
+BFS Queue
+queue = [start]
+
+Stores nodes for BFS traversal.
+
+Queue Remove
+node = queue.pop(0)
+
+Removes first element from queue.

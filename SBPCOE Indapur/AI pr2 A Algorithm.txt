@@ -1,0 +1,111 @@
+# A* Algorithm
+
+graph = {
+    'A': [('B', 1), ('C', 3)],
+    'B': [('D', 3)],
+    'C': [('D', 1)],
+    'D': []
+}
+
+h = {
+    'A': 4,
+    'B': 2,
+    'C': 1,
+    'D': 0
+}
+
+start = 'A'
+goal = 'D'
+
+open_list = [start]
+g_cost = {start: 0}
+parent = {start: start}
+
+while open_list:
+
+    n = open_list[0]
+
+    for v in open_list:
+        if g_cost[v] + h[v] < g_cost[n] + h[n]:
+            n = v
+
+    if n == goal:
+        path = []
+
+        while parent[n] != n:
+            path.append(n)
+            n = parent[n]
+
+        path.append(start)
+        path.reverse()
+
+        print("Path:", " -> ".join(path))
+        print("Cost:", g_cost[goal])
+        break
+
+    open_list.remove(n)
+
+    for (m, cost) in graph[n]:
+
+        new_cost = g_cost[n] + cost
+
+        if m not in g_cost or new_cost < g_cost[m]:
+            g_cost[m] = new_cost
+            parent[m] = n
+            open_list.append(m)
+
+
+
+##########################################################################
+
+Practical 2: A* Algorithm
+
+A* Algorithm finds shortest path between source and destination.
+
+It is intelligent search algorithm used in AI.
+
+Formula Used
+
+f(n)=g(n)+h(n)
+
+Where:
+
+g(n) = Actual cost
+h(n) = Heuristic value
+f(n) = Total estimated cost
+
+How A* Works
+
+Start from source node
+Calculate f(n)
+Select node with minimum cost
+Expand neighbours
+Repeat until goal reached
+
+Heuristic Function:- 
+
+Heuristic gives estimated distance to goal.
+Smaller heuristic → faster search.
+
+Applications:- 
+GPS navigation
+Robotics
+Video games
+Route finding
+
+###########################################################################3
+Code Explanation
+Open List
+open_list = [start]
+
+Stores nodes to visit.
+
+Cost Calculation
+g_cost[v] + h[v]
+
+Calculates total cost.
+
+Path Storage
+parent[m] = n
+
+Stores parent node.
